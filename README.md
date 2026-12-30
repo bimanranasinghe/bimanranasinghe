@@ -1,153 +1,58 @@
-<!-- ───────────── HEADER ───────────── -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0b0b0d,60:0f1a3a,100:4a8bf6&height=300&section=header&text=BIMAN%20RANASINGHE&fontSize=58&fontColor=ffffff&fontAlignY=42&desc=Short-Form%20Video%20Editor%20%C2%B7%20Reels%20%C2%B7%20TikTok%20%C2%B7%20Shorts&descSize=18&descAlignY=62&descColor=c9ccd3&animation=fadeIn&stroke=4a8bf6&strokeWidth=1" width="100%"/>
+<a href="https://biman-portfolio.vercel.app"><img src="assets/hero.png" width="100%" alt="Biman Ranasinghe — Stop losing viewers in the first second."/></a>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2600&pause=1000&color=4A8BF6&center=true&vCenter=true&width=700&lines=I+turn+raw+clips+into+scroll-stopping+edits.;45K%2B+subscribers+across+USANIZONE+%26+BIMKAZE.;From+%2420+per+edit+%C2%B7+delivered+in+2+days.;Open+for+remote+work+%E2%80%94+paid+trial+available." alt="typing" />
-
-<br/>
-
-<a href="https://biman-portfolio.vercel.app"><img src="https://img.shields.io/badge/▶_WATCH_MY_PORTFOLIO-4a8bf6?style=for-the-badge&labelColor=0b0b0d"/></a>
-<a href="https://wa.me/94726562297"><img src="https://img.shields.io/badge/WHATSAPP-25D366?style=for-the-badge&logo=whatsapp&logoColor=white&labelColor=0b0b0d"/></a>
-<a href="mailto:bimanranasinghe2@gmail.com"><img src="https://img.shields.io/badge/EMAIL-c9ccd3?style=for-the-badge&logo=gmail&logoColor=0b0b0d&labelColor=0b0b0d"/></a>
-
-</div>
-
-<br/>
-
-<!-- ───────────── STATS STRIP ───────────── -->
-<div align="center">
-
-| 🎬 Edits for | 📺 Subscribers | 💲 Starting at | ⏱️ Delivery | 🌏 Based in |
-|:---:|:---:|:---:|:---:|:---:|
-| Reels · TikTok · Shorts | **45K+** | **$20** / edit | **2 days** | Sri Lanka · GMT+5:30 |
-
-</div>
-
-<br/>
-
-<!-- ───────────── ABOUT ───────────── -->
-## `01` &nbsp; About
-
-> I'm **Biman**, a short-form video editor from Sri Lanka 🇱🇰. I run two anime story channels on YouTube,
-> **USANIZONE** and **BIMKAZE**, where I learned what keeps people watching: a hook in the first second,
-> cuts on the beat, and pacing that never lets go. Now I bring that to brands and creators.
-
-```diff
-+ Hook-first editing built for retention
-+ Captions, sound design, transitions, colour
-+ Fast 2-day turnaround, clear communication
-+ Paid trial edit before any long-term deal
-```
-
-<br/>
-
-<!-- ───────────── CHANNELS ───────────── -->
-## `02` &nbsp; My Channels
-
-<table>
-<tr>
-<td width="50%" align="center">
-<a href="https://www.youtube.com/@usanizone"><img src="https://img.shields.io/badge/USANIZONE-FF0000?style=for-the-badge&logo=youtube&logoColor=white"/></a>
-<br/><sub>Anime edits & emotional story Shorts</sub>
-</td>
-<td width="50%" align="center">
-<a href="https://www.youtube.com/@BIMKAZE"><img src="https://img.shields.io/badge/BIMKAZE-FF0000?style=for-the-badge&logo=youtube&logoColor=white"/></a>
-<br/><sub>Fast-hook anime story Shorts</sub>
-</td>
-</tr>
-</table>
-
-<br/>
-
-<!-- ───────────── PROJECTS ───────────── -->
-## `03` &nbsp; Things I've Built
-
-I also build small web tools for editors and creators:
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-#### 🎞️ [ClipForge AI Video Editor](https://github.com/bimanranasinghe/clipforge-ai-video-editor)
-Turns long videos into viral clips: finds high-energy moments and trims with precise timecodes.
-<br/><a href="https://clipforge-ai-video-edit.vercel.app/"><img src="https://img.shields.io/badge/Live-4a8bf6?style=flat-square"/></a> <img src="https://img.shields.io/badge/TypeScript-0b0b0d?style=flat-square&logo=typescript"/>
-
-</td>
-<td width="50%" valign="top">
-
-#### 🖼️ [Frame Grabber](https://github.com/bimanranasinghe/Frame-Grabber-Update)
-Upload a video, auto-detect the best frames, download them in any resolution. 100% client-side.
-<br/><a href="https://frame-grabber-update.vercel.app/"><img src="https://img.shields.io/badge/Live-4a8bf6?style=flat-square"/></a> <img src="https://img.shields.io/badge/HTML-0b0b0d?style=flat-square&logo=html5"/>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-#### 🚗 [Garage Grade Photo Studio](https://github.com/bimanranasinghe/Garage-Grade-Automotive-Photo-Studio)
-Professional automotive photo editing and enhancement studio.
-<br/><a href="https://garage-grade-automotive-photo-studi.vercel.app/"><img src="https://img.shields.io/badge/Live-4a8bf6?style=flat-square"/></a> <img src="https://img.shields.io/badge/HTML-0b0b0d?style=flat-square&logo=html5"/>
-
-</td>
-<td width="50%" valign="top">
-
-#### ✍️ [M4 Post Creator Tools](https://github.com/bimanranasinghe/biman-m4-post-creator-tools)
-Tools for creating social media posts.
-<br/><a href="https://biman-m4-post-creator-tools-9r-dl4hm02q7.vercel.app"><img src="https://img.shields.io/badge/Live-4a8bf6?style=flat-square"/></a> <img src="https://img.shields.io/badge/HTML-0b0b0d?style=flat-square&logo=html5"/>
-
-</td>
-</tr>
-</table>
-
-<br/>
-
-<!-- ───────────── TOOLKIT ───────────── -->
-## `04` &nbsp; Toolkit
-
-<div align="center">
-
-**Editing**
-<br/>
-<img src="https://skillicons.dev/icons?i=ae,pr,ps&theme=dark" />
-&nbsp;<img src="https://img.shields.io/badge/CapCut-0b0b0d?style=for-the-badge&logo=capcut&logoColor=white" height="48"/>
-
-**Building**
-<br/>
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nodejs,python,cpp,git,figma&theme=dark" />
-
-</div>
-
-<br/>
-
-<!-- ───────────── ACTIVITY ───────────── -->
-## `05` &nbsp; Activity
-
-<div align="center">
-<img src="https://streak-stats.demolab.com/?user=bimanranasinghe&theme=dark&background=0b0b0d&ring=4a8bf6&fire=4a8bf6&currStreakLabel=4a8bf6&hide_border=true" width="70%"/>
-<br/>
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=bimanranasinghe&bg_color=0b0b0d&color=c9ccd3&line=4a8bf6&point=ffffff&area=true&area_color=4a8bf6&hide_border=true" width="95%"/>
-</div>
-
-<br/>
-
-<!-- ───────────── CONTACT ───────────── -->
-## `06` &nbsp; Let's Work Together
-
-<div align="center">
-
-**Need Reels, TikToks or Shorts edited? Send me one clip and I'll show you what I can do.**
-
-<a href="https://wa.me/94726562297"><img src="https://img.shields.io/badge/WhatsApp-+94_72_656_2297-25D366?style=for-the-badge&logo=whatsapp&logoColor=white&labelColor=0b0b0d"/></a>
-<a href="mailto:bimanranasinghe2@gmail.com"><img src="https://img.shields.io/badge/Email-bimanranasinghe2@gmail.com-4a8bf6?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0b0b0d"/></a>
-<br/>
-<a href="https://www.linkedin.com/in/biman-ranasinghe-101776455"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="https://instagram.com/bimanranasinghe"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/></a>
-<a href="https://biman-portfolio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white"/></a>
+<a href="mailto:bimanranasinghe2@gmail.com?subject=Video%20editing%20project"><img src="assets/btn-hire.png" height="62" alt="Hire me"/></a>
+<a href="https://biman-portfolio.vercel.app"><img src="assets/btn-portfolio.png" height="62" alt="View portfolio"/></a>
+<a href="https://wa.me/94726562297"><img src="assets/btn-whatsapp.png" height="62" alt="WhatsApp me"/></a>
 
 <br/><br/>
-<img src="https://komarev.com/ghpvc/?username=bimanranasinghe&label=profile+views&color=4a8bf6&style=flat-square" />
+
+<img src="assets/h-showcase.png" width="100%" alt="Shorts that keep people watching."/>
+
+<a href="https://www.youtube.com/shorts/NLmap3KkhGc"><img src="assets/short-NLmap3KkhGc.png" width="19%" alt="She thought he didn't understand her"/></a>
+<a href="https://www.youtube.com/shorts/zqHERUC0STQ"><img src="assets/short-zqHERUC0STQ.png" width="19%" alt="Bro called him mediocre to his face"/></a>
+<a href="https://www.youtube.com/shorts/Ms3zUQbVRlA"><img src="assets/short-Ms3zUQbVRlA.png" width="19%" alt="He broke her chains like they were nothing"/></a>
+<a href="https://www.youtube.com/shorts/u0VvSbfjdjs"><img src="assets/short-u0VvSbfjdjs.png" width="19%" alt="She Pretends She Can't See Them"/></a>
+<a href="https://www.youtube.com/shorts/Bd8oa5gIj5c"><img src="assets/short-Bd8oa5gIj5c.png" width="19%" alt="He Defended Her When Everyone Laughed at Her"/></a>
+
+<sub>Tap a Short to watch it on YouTube · from my channels <a href="https://www.youtube.com/@usanizone">USANIZONE</a> and <a href="https://www.youtube.com/@BIMKAZE">BIMKAZE</a></sub>
+
+<br/><br/>
+
+<img src="assets/h-why.png" width="100%" alt="Why work with me."/>
+
+<img src="assets/why-hook.png" width="49%" alt="Hook-first editing"/>
+<img src="assets/why-fast.png" width="49%" alt="Fast turnaround, 2 days"/>
+<img src="assets/why-trial.png" width="49%" alt="Paid trial first"/>
+<img src="assets/why-price.png" width="49%" alt="From $20 per edit"/>
+
+<br/><br/>
+
+<img src="assets/h-tools.png" width="100%" alt="Everything a Short needs."/>
+
+<img src="assets/t-ae.png" width="32%" alt="After Effects"/>
+<img src="assets/t-pr.png" width="32%" alt="Premiere Pro"/>
+<img src="assets/t-cc.png" width="32%" alt="CapCut"/>
+
+<br/><br/>
+
+<img src="assets/h-build.png" width="100%" alt="Tools I made for creators."/>
+
+<a href="https://clipforge-ai-video-edit.vercel.app/"><img src="assets/p-clipforge.png" width="49%" alt="ClipForge AI Video Editor"/></a>
+<a href="https://frame-grabber-update.vercel.app/"><img src="assets/p-frame.png" width="49%" alt="Frame Grabber"/></a>
+<a href="https://garage-grade-automotive-photo-studi.vercel.app/"><img src="assets/p-garage.png" width="49%" alt="Garage Grade Photo Studio"/></a>
+<a href="https://biman-m4-post-creator-tools-9r-dl4hm02q7.vercel.app"><img src="assets/p-m4.png" width="49%" alt="M4 Post Creator Tools"/></a>
+
+<br/><br/>
+
+<img src="assets/h-cta.png" width="100%" alt="Ready for edits that keep people watching?"/>
+
+<a href="mailto:bimanranasinghe2@gmail.com?subject=Video%20editing%20project"><img src="assets/btn-hire.png" height="62" alt="Hire me"/></a>
+<a href="https://wa.me/94726562297"><img src="assets/btn-whatsapp.png" height="62" alt="WhatsApp me"/></a>
+
+<sub>bimanranasinghe2@gmail.com · +94 72 656 2297 · <a href="https://www.linkedin.com/in/biman-ranasinghe-101776455">LinkedIn</a> · <a href="https://instagram.com/bimanranasinghe">Instagram</a></sub>
+
+<img src="assets/footer.png" width="100%" alt=""/>
 
 </div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4a8bf6,60:0f1a3a,100:0b0b0d&height=140&section=footer" width="100%"/>

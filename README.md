@@ -1,13 +1,14 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0e75b6,50:6a11cb,100:ff6a00&height=280&section=header&text=RAN%20BIMAN%20RANASINGHE&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=32&desc=Content%20Creator%20•%20Video%20Editor%20•%20Tech%20Enthusiast&descAlignY=52&descSize=20" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0e75b6,50:6a11cb,100:ff6a00&height=280&section=header&text=RAN%20BIMAN%20RANASINGHE&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=32&desc=Short-Form%20Video%20Editor%20•%20Content%20Creator%20•%20Web%20Builder&descAlignY=52&descSize=20" width="100%"/>
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=2800&pause=900&color=0E75B6&center=true&vCenter=true&width=650&lines=Founder+%40+USANIZONE;Anime+Edits+%7C+Automotive+Content;Motion+Graphics+%26+3D+Learner;Turning+Raw+Clips+Into+Viral+Edits" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=2800&pause=900&color=0E75B6&center=true&vCenter=true&width=650&lines=Short-Form+Editor+for+Reels%2C+TikTok+%26+Shorts;45K%2B+YouTube+Subscribers;Founder+%40+USANIZONE+%26+BIMKAZE;Anime+Edits+%7C+Automotive+Content;Motion+Graphics+%26+3D+Learner;Turning+Raw+Clips+Into+Viral+Edits" alt="Typing SVG" />
 
 <br>
 
 <a href="#-about-me"><img src="https://img.shields.io/badge/About-0e75b6?style=for-the-badge"/></a>
-<a href="#-what-im-working-on"><img src="https://img.shields.io/badge/Projects-6a11cb?style=for-the-badge"/></a>
+<a href="#-hire-me"><img src="https://img.shields.io/badge/Hire_Me-25D366?style=for-the-badge"/></a>
+<a href="#-featured-projects"><img src="https://img.shields.io/badge/Projects-6a11cb?style=for-the-badge"/></a>
 <a href="#️-tech-stack"><img src="https://img.shields.io/badge/Tech_Stack-ff6a00?style=for-the-badge"/></a>
 <a href="#-github-analytics"><img src="https://img.shields.io/badge/Stats-0e75b6?style=for-the-badge"/></a>
 <a href="#-lets-connect"><img src="https://img.shields.io/badge/Connect-6a11cb?style=for-the-badge"/></a>
@@ -16,7 +17,8 @@
 
 <img src="https://komarev.com/ghpvc/?username=bimanranasinghe&label=PROFILE+VIEWS&color=0e75b6&style=for-the-badge" />
 <img src="https://img.shields.io/badge/📍_Sri_Lanka-6a11cb?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Status-Open_for_Collabs-brightgreen?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Status-Open_for_Work-brightgreen?style=for-the-badge" />
+<img src="https://img.shields.io/badge/YouTube-45K%2B_Subs-FF0000?style=for-the-badge&logo=youtube&logoColor=white" />
 <img src="https://img.shields.io/github/followers/bimanranasinghe?label=Followers&style=for-the-badge&color=0e75b6" />
 <img src="https://img.shields.io/badge/Editing_Since-2021-ff6a00?style=for-the-badge" />
 
@@ -38,13 +40,15 @@
 
 ```yaml
 name:               Biman Ranasinghe
-role:                Content Creator & Video Editor
+role:                Short-Form Video Editor & Content Creator
 based_in:            Sri Lanka 🇱🇰
-currently_building:  USANIZONE — Anime Edits & Automotive Content
+channels:            USANIZONE & BIMKAZE (45K+ subscribers)
+edits_for:           Instagram Reels | TikTok | YouTube Shorts
 currently_learning:  Motion Graphics & 3D Video Editing
-open_to:             Video Editing | Automotive Projects | Tech Customizations
+open_to:             Remote Video Editing | Paid Trial Edits
 looking_for_help:    Advanced After Effects Expressions & Motion Graphics
-portfolio:           biman-org.vercel.app
+rates:               From $20 per edit · 2-day delivery
+portfolio:           biman-portfolio.vercel.app
 fun_fact:            "I'll fine-tune a 70s edit for hours till it's perfect"
 ```
 
@@ -92,7 +96,47 @@ Cinematic slowed/reverb car edits for Facebook — BMW & Mercedes-AMG content, s
 
 </td>
 </tr>
+<tr>
+<td colspan="2" valign="top">
+
+### ⚡ BIMKAZE
+My second YouTube channel: emotional anime story Shorts with fast hooks and clean pacing. Together with USANIZONE, 45K+ subscribers.
+
+`#Shorts` `#AnimeStories` `#Retention`
+
+</td>
+</tr>
 </table>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0e75b6,100:6a11cb&height=3&width=100%" width="100%"/>
+
+## 💼 Hire Me
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/From-$20_per_edit-0e75b6?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Delivery-2_days-6a11cb?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Paid_Trial-Available-ff6a00?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Timezone-GMT%2B5:30-0e75b6?style=for-the-badge"/>
+
+<br><br>
+
+<a href="https://biman-portfolio.vercel.app" target="_blank"><img src="https://img.shields.io/badge/View_My_Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white"/></a>
+<a href="https://wa.me/94726562297" target="_blank"><img src="https://img.shields.io/badge/WhatsApp_Me-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"/></a>
+<a href="mailto:bimanranasinghe2@gmail.com"><img src="https://img.shields.io/badge/Email_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0e75b6,100:6a11cb&height=3&width=100%" width="100%"/>
+
+## 🚀 Featured Projects
+
+| Project | What it does | Live |
+|---|---|---|
+| 🎞️ **[ClipForge AI Video Editor](https://github.com/bimanranasinghe/clipforge-ai-video-editor)** | Turns long videos into viral clips: detects high-energy moments, trims with precise timecodes | [Open ↗](https://clipforge-ai-video-edit.vercel.app/) |
+| 🖼️ **[Frame Grabber](https://github.com/bimanranasinghe/Frame-Grabber-Update)** | Upload a video, auto-detect the best frames, download them in any resolution. Fully client-side | [Open ↗](https://frame-grabber-update.vercel.app/) |
+| 🚗 **[Garage Grade Automotive Photo Studio](https://github.com/bimanranasinghe/Garage-Grade-Automotive-Photo-Studio)** | Professional automotive photo editing and enhancement studio | [Open ↗](https://garage-grade-automotive-photo-studi.vercel.app/) |
+| ✍️ **[M4 Post Creator Tools](https://github.com/bimanranasinghe/biman-m4-post-creator-tools)** | Post creator tools for social content | [Open ↗](https://biman-m4-post-creator-tools-9r-dl4hm02q7.vercel.app) |
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0e75b6,100:6a11cb&height=3&width=100%" width="100%"/>
 
@@ -160,14 +204,23 @@ Cinematic slowed/reverb car edits for Facebook — BMW & Mercedes-AMG content, s
   <a href="https://instagram.com/bimanranasinghe" target="_blank">
     <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
   </a>
-  <a href="https://biman-org.vercel.app/" target="_blank">
+  <a href="https://biman-portfolio.vercel.app/" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" />
   </a>
-  <a href="mailto:youremail@example.com">
+  <a href="mailto:bimanranasinghe2@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
   <a href="https://www.youtube.com/@usanizone" target="_blank">
-    <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" />
+    <img src="https://img.shields.io/badge/USANIZONE-FF0000?style=for-the-badge&logo=youtube&logoColor=white" />
+  </a>
+  <a href="https://www.youtube.com/@BIMKAZE" target="_blank">
+    <img src="https://img.shields.io/badge/BIMKAZE-FF0000?style=for-the-badge&logo=youtube&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/biman-ranasinghe-101776455" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://wa.me/94726562297" target="_blank">
+    <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" />
   </a>
 </p>
 
